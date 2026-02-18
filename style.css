@@ -1,0 +1,22 @@
+/* TC06: Typography and Spacing Tweaks */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Ensure images and videos maintain proportions */
+.img-fluid {
+    height: auto;
+    object-fit: cover;
+}
+
+/* Custom shadow for the container */
+.container {
+    transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments for headings */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+}

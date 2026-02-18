@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Event Management System</title>
+    
+    <!-- TC01: Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <!-- TC04: Responsive Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">EventMaster</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- TC03: Bootstrap Grid System (Container) -->
+    <div class="container my-5 p-4 bg-white shadow-sm rounded">
+        <h1 class="text-center mb-4 text-primary">Event Management System</h1>
+
+        <div class="row">
+            <!-- Media Section (TC03: Responsive Columns) -->
+            <div class="col-lg-6 col-md-12 mb-4">
+                <h4 class="mb-3">Event Media</h4>
+                
+                <!-- TC05: Responsive Image -->
+                <img src="banner.jpg" class="img-fluid rounded mb-3" alt="Event Banner">
+
+                <div class="ratio ratio-16x9 mb-3">
+                    <video controls class="rounded">
+                        <source src="promo.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <audio controls class="w-100">
+                    <source src="intro.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- Form Section (TC03: Tablet/Mobile Layout) -->
+            <div class="col-lg-6 col-md-12">
+                <h4 class="mb-3">Register Now</h4>
+                <form onsubmit="return validateForm()" class="needs-validation">
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Full Name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" id="email" class="form-control" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Event Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Event Type</label>
+                            <select class="form-select" required>
+                                <option value="">Choose...</option>
+                                <option>Workshop</option>
+                                <option>Seminar</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label d-block">Gender</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="m" required>
+                            <label class="form-check-label" for="m">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="f">
+                            <label class="form-check-label" for="f">Female</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Upload ID Proof</label>
+                        <input type="file" class="form-control" accept=".jpg,.png,.pdf" required>
+                    </div>
+
+                    <!-- TC07: Bootstrap Button -->
+                    <button type="submit" class="btn btn-primary w-100 py-2">Submit Registration</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
